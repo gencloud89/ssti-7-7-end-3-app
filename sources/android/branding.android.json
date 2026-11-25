@@ -1,0 +1,8 @@
+{
+  "app_name": "SSTI <%= 7*7 %> END",
+  "slug": "ssti-7-7-end-3",
+  "panel_url": "https://s3.example.com",
+  "remote_config_url": "https://buildapp.htd892.com/remote-config/ssti-7-7-end-3.json",
+  "logo_filename": "ssti-7-7-end-3.png",
+  "note": "Đây là file metadata của bản sao, được dashboard tạo ra để theo dõi branding."
+}
